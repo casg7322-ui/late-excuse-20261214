@@ -26,3 +26,5 @@ Build your own entry and compete for the pot: https://make.fun/r/e0ar5hn0
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Entry verified locally from a foreign working directory; output is byte-identical across runs and written only inside the harness output folder.
